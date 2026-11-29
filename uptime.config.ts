@@ -38,6 +38,42 @@ const workerConfig: WorkerConfig = {
       // [OPTIONAL] `timeout` in millisecond, if not specified, default to 10000
       timeout: 10000,
       // [OPTIONAL] headers to be sent
+      {
+      id: 'homietv_web',
+      name: 'Homie TV',
+      method: 'GET',
+      target: 'https://homietv.com',
+      statusPageLink: 'https://homietv.com',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'Teldrive_web',
+      name: 'Teldrive',
+      method: 'GET',
+      target: 'https://teldrive.techpro.eu.org/',
+      statusPageLink: 'https://teldrive.techpro.eu.org/',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'chdlguard_bot',
+      name: 'CHDL Guard Bot',
+      method: 'GET',
+      target: 'https://api.telegram.org/bot__CHDLGUARD_BOT_TOKEN__/getMe',
+      statusPageLink: 'https://t.me/chdlguardbot',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'hires_support_bot',
+      name: 'Hi-Res Support Bot',
+      method: 'GET',
+      target: 'https://api.telegram.org/bot__HIRES_SUPPORT_BOT_TOKEN__/getMe',
+      statusPageLink: 'https://t.me/HiResSupportBot',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
       headers: {
         'User-Agent': 'Uptimeflare',
         Authorization: 'Bearer YOUR_TOKEN_HERE',
