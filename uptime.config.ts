@@ -97,7 +97,7 @@ const workerConfig: WorkerConfig = {
     // [Optional] timezone used in notification messages, default to "Etc/GMT"
     timeZone: 'Asia/Yangon',
     // [Optional] grace period in minutes before sending a notification
-    gracePeriod: 5,
+    gracePeriod: 2,
   },
 }
 
