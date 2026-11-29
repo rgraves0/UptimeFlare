@@ -50,6 +50,12 @@ jobs:
           if [[ -n "${{ secrets.TELEGRAM_CHAT_ID }}" ]]; then
             sed -i "s|__TELEGRAM_CHAT_ID__|${{ secrets.TELEGRAM_CHAT_ID }}|g" uptime.config.ts
           fi
+          if [[ -n "${{ secrets.CHDLGUARD_BOT_TOKEN }}" ]]; then
+            sed -i "s|__CHDLGUARD_BOT_TOKEN__|${{ secrets.CHDLGUARD_BOT_TOKEN }}|g" uptime.config.ts
+          fi
+          if [[ -n "${{ secrets.HIRES_SUPPORT_BOT_TOKEN }}" ]]; then
+            sed -i "s|__HIRES_SUPPORT_BOT_TOKEN__|${{ secrets.HIRES_SUPPORT_BOT_TOKEN }}|g" uptime.config.ts
+          fi
 
       - name: Install packages
         run: |
