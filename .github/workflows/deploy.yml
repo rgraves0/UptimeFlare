@@ -42,6 +42,15 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
 
+      - name: Inject secrets into config
+        run: |
+          if [[ -n "${{ secrets.TELEGRAM_BOT_TOKEN }}" ]]; then
+            sed -i "s|__TELEGRAM_BOT_TOKEN__|${{ secrets.TELEGRAM_BOT_TOKEN }}|g" uptime.config.ts
+          fi
+          if [[ -n "${{ secrets.TELEGRAM_CHAT_ID }}" ]]; then
+            sed -i "s|__TELEGRAM_CHAT_ID__|${{ secrets.TELEGRAM_CHAT_ID }}|g" uptime.config.ts
+          fi
+
       - name: Install packages
         run: |
           npm install
