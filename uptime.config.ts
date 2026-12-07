@@ -73,6 +73,33 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       timeout: 10000,
     },
+    {
+      id: 'DL_bot',
+      name: 'DL Bot',
+      method: 'GET',
+      target: 'https://api.telegram.org/bot__HIRES_SUPPORT_BOT_TOKEN__/getMe',
+      statusPageLink: 'https://t.me/DlZip_bot',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'Tidal__User_3_bot',
+      name: 'Tidal User 3 Bot',
+      method: 'GET',
+      target: 'https://api.telegram.org/bot__HIRES_SUPPORT_BOT_TOKEN__/getMe',
+      statusPageLink: 'https://t.me/tduser3bot',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'Tidal__User_Bot_2_bot',
+      name: 'Tidal User Bot 2',
+      method: 'GET',
+      target: 'https://api.telegram.org/bot__HIRES_SUPPORT_BOT_TOKEN__/getMe',
+      statusPageLink: 'https://t.me/TidalUser2_bot',
+      expectedCodes: [200],
+      timeout: 10000,
+    }, 
   ],
   // [Optional] Notification settings
   notification: {
